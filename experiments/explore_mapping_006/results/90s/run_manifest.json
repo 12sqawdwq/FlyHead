@@ -1,0 +1,86 @@
+{
+  "run_id": "20261129T144624Z_five_controller_v003_90s_2dh2",
+  "previous_run_id": "20261129T142721Z_five_controller_v003_wvyn",
+  "base_commit": "1a2a2d85dc1ca7a1853bc296eb8299df944f44af",
+  "experiment_branch_at_run": "agent/codex/explore-mapping-006",
+  "map_id": "real_console_map",
+  "cutoffs_s": [
+    33,
+    90
+  ],
+  "maximum_s": 90,
+  "arms": [
+    "navigator",
+    "geometry_equal",
+    "fly_reflex",
+    "nav2_mppi",
+    "sac_r_pv_stam"
+  ],
+  "scenarios": [
+    "clear",
+    "static",
+    "head_on",
+    "crossing",
+    "combined"
+  ],
+  "scan_noise_seeds": [
+    7,
+    11,
+    19
+  ],
+  "sim_step_s": 0.1,
+  "goal_tolerance_m": 0.2,
+  "dynamic_keepout_s": 2.5,
+  "plant_limits_m_s_rad_s": [
+    0.26,
+    0.4
+  ],
+  "map_sha256": {
+    "floor.npy": "c449744776981f85b41825c34c2ea3fcb3408a7f946e644a882109f3071c23ca",
+    "map.pgm": "ed2dc6b4679161b0a6ed57a0ee6c50dfff13711c68d3925ab741a670bb77e512",
+    "map.ply": "143d2ea30c0dc73c8911e9a138a3dddb5cdbf3236357d1c24e85d5687252eced",
+    "map.yaml": "1d695cdc25651b933adcc3330cb352c28084d8ff4a7f746adf559cfca8aff45c",
+    "obst_bins.npy": "6a1a0c0cd44608d37daaf34479d6b5492ebedb533ba0d845a614bc6357f098a0",
+    "obst_hmax.npy": "182cee792c7c711d9ca530b1a12d3c8d9d6812c9680afb99347d96176dea059d",
+    "obst_hmin.npy": "107be187ebc0887e53ff36eb93e4fc490ee9f4f945e89c144c53434bab9bd192"
+  },
+  "source_sha256": {
+    "run_suite.py": "d38112a87e59b46cad925bf0fe719bfb6e78b283f729a3b1ec4b8cc3d31fd668",
+    "simulate.py": "fca8ebea8b9d53f01af4e1f365dd5e0bf558b05c36548e985ba18b4e5624bc9d",
+    "policies.py": "1363b4214ea72f6d0f04eb655d99841fa15ea516769868d01f452d4d96adeaed",
+    "PROTOCOL.md": "cbfa971a430c16bffc2619d8afde65b8fb321b69a67a6fc0e53e4dfb22752b9d",
+    "mppi/offline_mppi.cpp": "67ff785640bc28186341a00a6ed1cb741772438c028f5f475f13b33ba1d26a57",
+    "mppi/CMakeLists.txt": "afeb8f910839fd25949283ba0003dbc0c3f9bad4b4d5af1e892dd314d4c8b3e3",
+    "runtime/setup_ros.sh": "19b15d4b70fdc789b3e4b59b2651d18c2152d16ec0740c8ba547d64e02a4bd1b",
+    "runtime/build_mppi.sh": "a5a26af539491fa874008a0075b67f769265c82caa7009202c597fb2c4583ca4",
+    "runtime/run_mppi.sh": "40443774d77d22fc2619e8d5b85e3dccb50aa6e65c7e64d7c2fd0d84b013fd93"
+  },
+  "pv_weight_sha256": "6913c09cffb3cef7cefb26635c635bf7a2e478e27ffb5a6efc236c0d809d00e3",
+  "mppi_binary_sha256": "64a06966054b419efb7652459c2032c71cb8f6976b2c03b87550c19f47410e1b",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "nav2_package_records": [
+    {
+      "name": "ros2-nav2-mppi-controller",
+      "version": "1.3.14",
+      "build": "np2py314hf577b32_31"
+    },
+    {
+      "name": "ros2-nav2-core",
+      "version": "1.3.14",
+      "build": "np2py314h53a0733_31"
+    },
+    {
+      "name": "ros-jazzy-nav2-mppi-controller",
+      "version": "1.3.14",
+      "build": "hb0f4dca_31"
+    }
+  ],
+  "previous_run_manifest_sha256": "b61ae0463d0c21818c7b1586b8d1b288b39630a72098abe96883fa529edd9c52",
+  "driver_sha256": "fd0327483981b6f654b17eebce2e1ebc3adfd0dacaabfcc773f6a9bbf386713e",
+  "original_csv_sha256": {
+    "cutoffs.csv": "6e0871a86d0ebec6f1f5adcf2853bb62e95ab82cf5b573b2f00021685ac1fd09",
+    "trial_cutoffs.csv": "023bdcecd677cf0faa8177670871d8ef7c566c46259b5802a3e10aed3300909d",
+    "late_arrivals.csv": "028605aab55f967dc981e819e71b30b0a1daf21519d0f2385b859863fc99b70d"
+  },
+  "experiment_scripts_tracked_at_run": false
+}
